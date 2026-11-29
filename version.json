@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.9.0",
-  "apkUrl": "https://github.com/ameenpaleri/mee-for-nms/releases/download/v0.9.0/MEE-for-NMS-v0.9.0-release.apk",
+  "versionCode": 15,
+  "versionName": "0.9.1",
+  "apkUrl": "https://github.com/ameenpaleri/mee-for-nms/releases/download/v0.9.1/MEE-for-NMS-v0.9.1-release.apk",
   "notes": "New Settings screen with PIN lock, slower cursor, themes, offline screen, resume last page and more."
 }
